@@ -9,7 +9,7 @@ messages; it stays generic. Example data in tests uses neutral names.
 
 | Layer | Choice |
 | --- | --- |
-| Language | Python 3.12, standard library only at runtime |
+| Language | Python 3.14, standard library only at runtime |
 | UI | tkinter (`radio/gui/`) |
 | External programs | mpv, yt-dlp, streamlink, found by `radio/tools.py` |
 | Tests | pytest; the `local` tier (`scripts/e2e.py`) opens real windows |
